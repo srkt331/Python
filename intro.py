@@ -38,3 +38,13 @@ print("""Your Learning Path:
 \t -Data Engineering
 \t -AI""") #triple quotes are used to print the message in multiple lines
 
+name = "srkt"
+language = "Python"
+print("My name is", name) #comma is used to print the variable value in the message
+print(name, "is learning", language)
+print(name, "wants to become",  language, "expert")
+
+#input() function is used to take input from the user
+
+name = input("enter your name: ")
+print("Hello", name)
